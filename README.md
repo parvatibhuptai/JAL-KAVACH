@@ -1,4 +1,4 @@
-# Project JAL-KAVACH: Predictive WASH Management Platform
+# Project JAL-KAVACH: Predictive WASH Management Platform - built for iit kgp kshitij 2026 wash innovation challenge finals
 
 **JAL-KAVACH** is an integrated IoT and predictive UI platform designed to proactively manage Water, Sanitation, and Hygiene (WASH) systems in rural and semi-urban communities. By replacing expensive, reactive chemical testing with data-driven predictive modeling, it offers a scalable, low-cost solution to critical public health and water scarcity issues.
 
